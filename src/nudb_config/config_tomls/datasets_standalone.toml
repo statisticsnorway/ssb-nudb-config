@@ -40,6 +40,9 @@
             "pers_kjoenn",
         ]
 
+        [datasets.gr_nasjprov.dataset_specific_renames]
+            'poeng' = 'gr_nasjprov_poeng'
+
 
     [datasets.gr_karakterer]
         team = "utd-bhgskole"

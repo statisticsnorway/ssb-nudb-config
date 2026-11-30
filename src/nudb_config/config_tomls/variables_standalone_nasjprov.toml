@@ -20,7 +20,7 @@
     [variables.gr_nasjprov_poeng]
 		unit = "gr"
 		dtype = "INTEGER"
-		renamed_from = ["poeng", "nasjprov_poeng"]
+		renamed_from = ["nasjprov_poeng"]  # not adding "poeng" since the name is very generic... Its added to dataset specific rename instead
 		description_short = "Rawscore from national test."
 
     [variables.gr_nasjprov_skalapoeng]
