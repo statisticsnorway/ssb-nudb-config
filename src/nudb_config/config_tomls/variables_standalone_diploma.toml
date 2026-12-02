@@ -22,7 +22,7 @@
         length = [13, 18]
 		dtype = "STRING"
         klass_codelist = 0
-		renamed_from = ["vitnr"]
+		renamed_from = ["vitnr", "vitnemaalsnummer"]
         description_short = "Vitnemålsnummer. En person kan ha flere vitnemål."
 
     [variables.vg_vitnemaal_erfoerstegangsvm]
@@ -62,19 +62,19 @@
         length = [4, 6]
 		dtype = "STRING"
         klass_codelist = 0
-		renamed_from = ["nvb_programomraade"]
+		renamed_from = ["nvb_programomraade", "kurskode"]
         description_short = "Programområdekode. Tilsvarer kurskode for R94."
 
     [variables.vg_vitnemaal_fravaer_dager]
 		unit = "vg"
 		dtype = "FLOAT"
         klass_codelist = 0
-		renamed_from = ["fravaer_dager"]
+		renamed_from = ["fravaer_dager", "fradag"]
         description_short = "Fravær dette året i dager."
 
     [variables.vg_vitnemaal_fravaer_timer]
 		unit = "vg"
 		dtype = "FLOAT"
         klass_codelist = 0
-		renamed_from = ["fravaer_timer"]
+		renamed_from = ["fravaer_timer", "fratimer"]
         description_short = "Fravær dette året i timer."
