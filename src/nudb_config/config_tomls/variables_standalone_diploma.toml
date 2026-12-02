@@ -7,7 +7,7 @@
 		length = [4]
 		dtype = "STRING"
         klass_codelist = 0
-		renamed_from = ["avgang"]
+		renamed_from = ["avgang", "vitnemaal_avgangsaar"]
         description_short = "Avgangsår. Det kalenderåret man har fullført og bestått vitnemålet."
 
     [variables.vg_vitnemaal_utstedelsesdato]
@@ -30,7 +30,7 @@
         length = [1]
 		dtype = "BOOLEAN"
         klass_codelist = 0
-		renamed_from = ["primaer"]
+		renamed_from = ["primaer", "foerstegangsvm"]
         description_short = "Angir om utsteder anser dette å være et førstegangsvitnemål."
 
     [variables.vg_vitnemaal_reformkode]
@@ -54,7 +54,7 @@
         length = [1]
 		dtype = "BOOLEAN"
         klass_codelist = 0
-		renamed_from = ["gskomp"]
+		renamed_from = ["gskomp", "generell_studiekompetanse_dokument"]
         description_short = "Angir om 'har oppnådd generell studiekompetanse' står på dokumentet."
 
     [variables.vg_vitnemaal_programomraade]
