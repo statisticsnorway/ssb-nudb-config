@@ -14,7 +14,7 @@
 		unit = "tid"
 		dtype = "DATETIME"
         klass_codelist = 0
-		renamed_from = ["utdato"]
+		renamed_from = ["utdato", "vitnemaal_dato_utstedt"]
         description_short = "Utstedelsesdato. Datoen vitnemålet ble utstedt."
 
     [variables.vg_vitnemaal_vitnemaalsnummer]
@@ -46,7 +46,7 @@
         length = [1]
 		dtype = "STRING"
         klass_codelist = 0
-		renamed_from = ["vitstat"]
+		renamed_from = ["vitstat", "vgdokstatuskode"]
         description_short = "Statuskode. A = Annullert betyr at dokumentet egentlig er slettet."
 
     [variables.vg_vitnemaal_ergenstudkomp]
