@@ -1,0 +1,80 @@
+###########################
+# Vitnemål i videregående #
+###########################
+
+    [variables.vg_vitnemaal_avgangsaar]
+		unit = "tid"
+		length = [4]
+		dtype = "STRING"
+        klass_codelist = 0
+		renamed_from = ["avgang"]
+        description_short = "Avgangsår. Det kalenderåret man har fullført og bestått vitnemålet."
+
+    [variables.vg_vitnemaal_utstedelsesdato]
+		unit = "tid"
+		dtype = "DATETIME"
+        klass_codelist = 0
+		renamed_from = ["utdato"]
+        description_short = "Utstedelsesdato. Datoen vitnemålet ble utstedt."
+
+    [variables.vg_vitnemaal_vitnemaalsnummer]
+		unit = "vg"
+        length = [13, 18]
+		dtype = "STRING"
+        klass_codelist = 0
+		renamed_from = ["vitnr"]
+        description_short = "Vitnemålsnummer. En person kan ha flere vitnemål."
+
+    [variables.vg_vitnemaal_erfoerstegangsvm]
+		unit = "vg"
+        length = [1]
+		dtype = "BOOLEAN"
+        klass_codelist = 0
+		renamed_from = ["primaer"]
+        description_short = "Angir om utsteder anser dette å være et førstegangsvitnemål."
+
+    [variables.vg_vitnemaal_reformkode]
+		unit = "vg"
+        length = [2, 3]
+		dtype = "STRING"
+        klass_codelist = 0
+		renamed_from = ["reformkode"]
+        description_short = "Reformkode. Enten KL eller R94."
+
+    [variables.vg_vitnemaal_statuskode]
+		unit = "vg"
+        length = [1]
+		dtype = "STRING"
+        klass_codelist = 0
+		renamed_from = ["vitstat"]
+        description_short = "Statuskode. A = Annullert betyr at dokumentet egentlig er slettet."
+
+    [variables.vg_vitnemaal_ergenstudkomp]
+		unit = "vg"
+        length = [1]
+		dtype = "BOOLEAN"
+        klass_codelist = 0
+		renamed_from = ["gskomp"]
+        description_short = "Angir om 'har oppnådd generell studiekompetanse' står på dokumentet."
+
+    [variables.vg_vitnemaal_programomraade]
+		unit = "vg"
+        length = [4, 6]
+		dtype = "STRING"
+        klass_codelist = 0
+		renamed_from = ["nvb_programomraade"]
+        description_short = "Programområdekode. Tilsvarer kurskode for R94."
+
+    [variables.vg_vitnemaal_fravaer_dager]
+		unit = "vg"
+		dtype = "FLOAT"
+        klass_codelist = 0
+		renamed_from = ["fravaer_dager"]
+        description_short = "Fravær dette året i dager."
+
+    [variables.vg_vitnemaal_fravaer_timer]
+		unit = "vg"
+		dtype = "FLOAT"
+        klass_codelist = 0
+		renamed_from = ["fravaer_timer"]
+        description_short = "Fravær dette året i timer."

@@ -123,6 +123,36 @@
         team = "utd-vg"
         bucket = "vgu"
         path_glob = "vgu/klargjorte-data/videregaaende-vitnemaal_p[0-9][0-9][0-9][0-9]_p[0-9][0-9][0-9][0-9]_v*[0-9].parquet"
+        variables = [
+            # pers
+            "snr",
+            "fnr",
+
+            # tid
+            "vg_vitnemaal_avgangsaar",
+            "vg_vitnemaal_dato_utstedt",
+
+            # skole
+            "orgnrbed",
+            "orgnr_foretak",
+            "utd_skolekom",
+
+            # vitnemaalvar
+            "vg_vitnemaal_vitnemaalsnummer",
+            "vg_vitnemaal_erfoerstegangsvm",
+            "vg_vitnemaal_reformkode",
+            "vg_vitnemaal_statuskode",
+            "vg_vitnemaal_ergenstudkomp",
+
+            # elev
+            "vg_vitnemaal_programomraade",
+            "vg_utdprogram",
+            "utd_klassetrinn",
+            "nus2000",
+            "vg_kompetanse_nus",
+            "vg_vitnemaal_fravaer_dager",
+            "vg_vitnemaal_fravaer_timer",
+        ]
 
 
     [datasets.vg_vitnemaal_karakterer]
