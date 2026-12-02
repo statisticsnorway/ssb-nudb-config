@@ -126,6 +126,7 @@
         variables = [
             # ident
             "snr",
+            "fnr",
             "vg_vitnemaal_vitnemaalsnummer",
 
             # tid
