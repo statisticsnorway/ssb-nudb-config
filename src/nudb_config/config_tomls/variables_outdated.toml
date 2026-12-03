@@ -76,6 +76,8 @@
 		outdated_comment = "Bør erstattes av utd_aktivitet_slutt"
 
 	[variables.ktrinn]
+		vardef_id = "RNB-B8CH"  # utd_klassetrinn
+		description_short = "Klassetrinn angir hvor i utdanningsløpet eleven/studenten befinner seg (for eksempel 1. - 10. trinn i grunnskolen)"
 		unit = "utdatert"
 		dtype = "STRING"
 		length = [2]

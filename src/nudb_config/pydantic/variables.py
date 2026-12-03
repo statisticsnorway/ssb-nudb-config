@@ -23,6 +23,7 @@ class Variable(DotMapBaseModel):
         unit: Logical grouping the variable belongs to.
         dtype: Storage or semantic type of the variable.
         description_short: Optional short description.
+        vardef_id: Identifier of the corresponding published Vardef definition.
         length: Allowed lengths for string fields, if constrained.
         klass_codelist: KLASS codelist identifier, if applicable.
         klass_codelist_from_date: Earliest date for the codelist.
@@ -47,6 +48,7 @@ class Variable(DotMapBaseModel):
     unit: str
     dtype: DTYPE_FIELD_TYPE
     description_short: str | None = None
+    vardef_id: str | None = None
     length: list[int] | None = None
 
     klass_codelist: int | None = None

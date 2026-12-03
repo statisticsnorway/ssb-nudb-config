@@ -1,4 +1,5 @@
 [variables.pers_kjoenn]
+	vardef_id = "G7_KGiXq"  # kjoenn
 	unit = "pers"
 	dtype = "STRING"
 	description_short = "Personens kjønn, hentet fra FREGs situasjonsuttak."
@@ -75,6 +76,7 @@
 ############
 
 [variables.pers_statsborgerskap]
+    vardef_id = "ePOycC0b"  # land_ssb_3
     unit = "pers"
     dtype = "STRING"
     description_short = "Statborgerskap land - 3 siffer landkode (SSB3)."
@@ -88,6 +90,7 @@
 
 
 [variables.pers_bokommune_nr]
+    vardef_id = "fM3DUf8O"  # komm_nr
     unit = "pers"
     dtype = "STRING"
     description_short = "Bokommune ved måletidspunkt."
@@ -102,6 +105,7 @@
 
 
 [variables.pers_gkrets_nr]
+    vardef_id = "-ChmmV4i"  # gkrets_nr
     unit = "pers"
     dtype = "STRING"
     description_short = "Grunnkrets ved måletidspunkt."
@@ -114,6 +118,7 @@
     derived_relevant_datasets = ["utd_person"]
 
 [variables.pers_bydel_nr]
+    vardef_id = "_B2Z2lJs"  # bydel_nr
     unit = "pers"
     dtype = "STRING"
     description_short = "Bydel ved måletidspunkt."
@@ -127,6 +132,7 @@
 
 
 [variables.pers_bokommune_16aar]
+    vardef_id = "fM3DUf8O"  # komm_nr
     unit = "pers"
     dtype = "STRING"
     description_short = "Bokommune ved utgang av året, personen fylte 16 år. For de yngre enn 16: siste kjente bokommune."
@@ -141,6 +147,7 @@
 
 
 [variables.pers_foedeland]
+    vardef_id = "ePOycC0b"  # land_ssb_3
     unit = "pers"
     dtype = "STRING"
     description_short = "Fødeland - 3 siffer landkode (SSB3)."
@@ -154,6 +161,7 @@
 
 
 [variables.pers_fra_land]
+    vardef_id = "ePOycC0b"  # land_ssb_3
     unit = "pers"
     dtype = "STRING"
     description_short = "Landet personen flyttet fra, 3-sifret landkode (SSB3), hentet fra INNVBEF-datasettet."
@@ -168,6 +176,7 @@
 
 
 [variables.pers_landbak3gen]
+    vardef_id = "ePOycC0b"  # land_ssb_3
     unit = "pers"
     dtype = "STRING"
     description_short = "Bakgrunnsland - 3 siffer landkode (SSB3)."

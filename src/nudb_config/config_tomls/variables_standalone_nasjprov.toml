@@ -84,6 +84,7 @@
 		klass_codelist = 0  # This means that the variable is never supposed to have a klass_codelist or klass_variant or similar.
 
     [variables.gro_avgiverskole_navn]
+        vardef_id = "HxAQteYY"  # gro_skolenavn_inn
         unit = "skole"
         dtype = "STRING"
         description_short = "Innrapportert skolenavn til barneskolen som eleven gikk på."

@@ -10,6 +10,7 @@
     derived_uses_datasets = ["utd_hoeyeste"]
 
 [variables.utd_hoeyeste_dato]
+    vardef_id = "Q8kilIFi"
     unit = "tid"
     dtype = "DATETIME"
     description_short = "Dato knyttet til personens høyeste utdanning."
@@ -27,6 +28,7 @@
     derived_uses_datasets = ["utd_hoeyeste"]
 
 [variables.utd_hoeyeste_nus2000_ujustert]
+    vardef_id = "kfrNkfM1"  # nus2000
     unit = "utd"
     dtype = "STRING"
     length = [6]

@@ -27,6 +27,7 @@ variables_sort_unit = [
 #################
 
 	[variables.snr]
+		vardef_id = "6ZISC72_"
 		unit = "pers"
 		dtype = "STRING"
 		length = [7, 36]
@@ -35,6 +36,7 @@ variables_sort_unit = [
 		klass_codelist = 0  # This means that the variable is never supposed to have a klass_codelist or klass_variant or similar.
 
 	[variables.fnr]
+		vardef_id = "kxrf8TBs"
 		unit = "pers"
 		dtype = "STRING"
 		description_short = "fødselsnummer"
@@ -46,6 +48,7 @@ variables_sort_unit = [
 #############################
 
 	[variables.nus2000]
+		vardef_id = "kfrNkfM1"
 		unit = "fag"
 		dtype = "STRING"
 		description_short = "Utdanningsstandard"
@@ -64,6 +67,7 @@ variables_sort_unit = [
 
 
 	[variables.utd_datakilde]
+		vardef_id = "JIUBa3h0"  # utd_hoeyeste_datakilde
 		unit = "data"
 		dtype = "STRING"
 		description_short = "Kildene til utdanningsdata (dataleverandør eller system)"
@@ -117,6 +121,7 @@ variables_sort_unit = [
 
 
     [variables.utd_skoleaar_start]
+        vardef_id = "Zs2r9npA"
         unit = "tid"
         dtype = "STRING"
         description_short = "Kalenderår når skoleåret starter (åååå)"
@@ -126,6 +131,8 @@ variables_sort_unit = [
 
 
     [variables.uh_eksamen_dato]
+        vardef_id = "9CCaxdoJ"
+        description_short = "Dato for avlagt eksamen ved universitet elle høyskole. Består av år rapportert og termin rapportert."
         unit = "tid"
         dtype = "DATETIME"
 		klass_codelist = 0  # This means that the variable is never supposed to have a klass_codelist or klass_variant or similar.
@@ -154,6 +161,7 @@ variables_sort_unit = [
 
 
     [variables.gro_skolenavn_inn]
+        vardef_id = "HxAQteYY"
         unit = "skole"
         dtype = "STRING"
         description_short = "Innrapportert skolenavn (Ny i NUDB fom. 2026?)"
@@ -162,6 +170,7 @@ variables_sort_unit = [
 
 
 	[variables.utd_skolekom]
+		vardef_id = "fM3DUf8O"  # komm_nr
 		unit = "skole"
 		dtype = "STRING"
 		description_short = "Kommunenummer til utdanningsinstitusjon (ikke bedrift i tilfeller fagopplæring)"
@@ -177,12 +186,14 @@ variables_sort_unit = [
 ############################
 
 	[variables.utd_klassetrinn]
+		vardef_id = "RNB-B8CH"
 		unit = "fag"
 		dtype = "INTEGER"
 		description_short = "Klassetrinnet er økt med 1 for å tilpasses til 10-årig grunnskole/samsvare med klassetrinn i NUS2000-standarden."
 		renamed_from = ["kltrinn2000"]
 
 	[variables.utd_aktivitetsnivaa_heltid_deltid]
+		vardef_id = "SWVtJA8j"
 		unit = "fag"
 		dtype = "STRING"
 		description_short = "Heltid betyr at aktivitetsnivå >= 70%, ellers deltid  Leveres foreløpig på filer til NUDB-teamet, tas bare med på ny Avslutta-tabell ved behov."
@@ -199,6 +210,7 @@ variables_sort_unit = [
 		renamed_from = ["evufjern"]
 
 	[variables.utd_utdanningstype]
+		vardef_id = "1NlZmAmH"
 		unit = "fag"
 		dtype = "STRING"
 		description_short = "Grupperingen er laget ved å kombinere opplysninger om utdanningens art, institusjonens næringskode og lovverket som regulerer utdanningsvirksomheten (Lov om grunnskolen og den videregående opplæringa (opplæringslova), Lov om frittståande skolar (friskolelova), Lov om fagskoleutdanning, Lov om folkehøyskoler (folkehøyskoleloven) og Lov om universiteter og høyskoler). Den særskilte skoleslagsgrupperingen er en intern kode som benyttes i statistikkproduksjonen. Grupperingen har som formål å gi en m er presis angivelse av ulike skole- og utdanningstyper innenfor utdanningssystemet. Den vil være en sentral grupperingsvariabel i tabeller over utdanning publisert i Statistisk sentralbyrå."
@@ -208,6 +220,7 @@ variables_sort_unit = [
 
 	# Utveksling ikke kun på UH?
 	[variables.utd_utveksling]
+		vardef_id = "rr8DZOG2"
 		unit = "uh"
 		dtype = "STRING"
 		description_short = "Studenter hvor det foreligger en avtale med en ekstern institusjon, og hvor varigheten på avtalen er på minst tre måneder. Gjelder per 1.oktober."
@@ -245,6 +258,7 @@ variables_sort_unit = [
 		renamed_from = ["elevstatus"]
 
 	[variables.gro_skolenr_inn]
+        vardef_id = "KZabXKsv"
         unit = "gro"
         dtype = "STRING"
         description_short = "Fylkenes skolenummer (VIGO eller Udir). (Ny i NUDB fom. 2026?)"
@@ -302,6 +316,7 @@ variables_sort_unit = [
 		klass_codelist = 0  # This means that the variable is never supposed to have a klass_codelist or klass_variant or similar.
 
 	[variables.vg_antall_fag_elevkurs]
+		vardef_id = "dZTBSf5p"
 		unit = "vg"
 		dtype = "INTEGER"
 		description_short = "Antall fag på elevkurset beregnes i VIGO. Fag med fagstatus B (meropplæring) er ikke med i beregningen. Det kan forekomme 0 (null)"
@@ -386,6 +401,7 @@ variables_sort_unit = [
 		renamed_from = ["rett"]
 
 	[variables.vg_ernylaerling]
+		vardef_id = "hg-VkbwL"
 		unit = "vg"
 		dtype = "BOOLEAN"
 		description_short = "Førstegangsregistrert i fagopplæring. (Ny i NUDB fom. 2026?)"
@@ -431,6 +447,7 @@ variables_sort_unit = [
         klass_codelist = 0 # This means that the variable is never supposed to have a klass_codelist or klass_variant or similar. Merkevariabel
 
 	[variables.fa_institusjon_id]
+		vardef_id = "ALnvHok3"
 		unit = "fa"
 		dtype = "STRING"  # missing information...
 		renamed_from = ["skolenr"]
@@ -443,6 +460,7 @@ variables_sort_unit = [
 		description_short = "(Ny i NUDB fom. 2026?)"
 
 	[variables.fa_studiestednr_inn]
+		vardef_id = "k5PPSXXP"
 		unit = "fa"
 		dtype = "STRING"  # missing information...
 		description_short = "Studiested ved eller underlagt fagskolen. (Ny i NUDB fom. 2026?)"
@@ -450,24 +468,28 @@ variables_sort_unit = [
 		renamed_from = ["studiestednr"]
 
 	[variables.fa_utveksl_varighet_dager]
+		vardef_id = "Wz1swnzh"
 		unit = "fa"
 		dtype = "INTEGER"  # HVA ER VARIGHETEN I? Måneder?
 		description_short = "Varigheten på utvekslingsoppholdet i antall dager. (Ny i NUDB fom. 2026?)"
 		renamed_from = ["utveksl_varighet"]
 
 	[variables.fa_tilbudskode]
+		vardef_id = "7VXP9XoZ"
 		unit = "fa"
 		dtype = "STRING"
 		description_short = "Institusjonens egen kode for tilbudet (tilbud = kurs/utdanninger). (Ny i NUDB fom. 2026?)"
 		renamed_from = ["fagsk_tilbudskode_tilb"]
 
 	[variables.fa_tilbudsnavn]
+		vardef_id = "BF_f9TEh"
 		unit = "fa"
 		dtype = "STRING"
 		description_short = "Institusjonens eget navn for tilbudet. (New variable 2026)"
 		renamed_from = ["fagsk_tilbudnavn_tilb"]
 
 	[variables.fa_nettbasert_antall_samledager_tilbud]
+		vardef_id = "C_LE2WOe"
 		unit = "fa"
 		dtype = "INTEGER"
 		description_short = "Antall samledager for nettbaserte tilbud med samling. (New variable 2026)"
@@ -479,6 +501,7 @@ variables_sort_unit = [
 #########################################################
 
 	[variables.fuh_opptaksgrunnlag]
+		vardef_id = "a22ydhND"
 		unit = "fuh"
 		dtype = "STRING"
 		description_short = "Studiekompetansegrunnlag"
@@ -487,6 +510,7 @@ variables_sort_unit = [
 		klass_codelist = 957
 
 	[variables.fuh_nett_eller_stedbasert]
+		vardef_id = "nCBhjQc2"
 		unit = "fag"
 		dtype = "STRING"
 		description_short = "Angir hvordan undervisningen er organisert"
@@ -495,6 +519,7 @@ variables_sort_unit = [
 		renamed_from = ["organisering", "utd_nett_eller_stedbasert"]
 
 	[variables.fuh_utvekslingsland]
+		vardef_id = "z3a6GfOY"
 		unit = "land"
 		dtype = "STRING"
 		description_short = "Landkode for hvor utvekslingsstudentene faktisk studerer."
@@ -507,6 +532,7 @@ variables_sort_unit = [
 ############################################
 
 	[variables.uh_institusjon_id]
+		vardef_id = "JOAiA8Gi"
 		unit = "skole"
 		dtype = "STRING"
 		description_short = "Ident for universitet eller høyskole"
@@ -530,6 +556,7 @@ variables_sort_unit = [
 		description_short = "Studentens geografiske studiested. (New variable 2026)"
 
     [variables.uh_campus_kommune]
+        vardef_id = "VkjvrBCa"
         unit = "uh"
         dtype = "STRING"
         length = [4]
@@ -544,12 +571,14 @@ variables_sort_unit = [
         renamed_from = ["termrapp"]
 
     [variables.uh_studieprogram]
+        vardef_id = "S4Z10hkn"
         unit = "fag"
         dtype = "STRING"
         description_short = "Studentens studieprogram. Et studieprogram kjennetegnes ved at det ikke er nødvendig å søke nytt opptak for å ta nye emner innenfor studieprogrammet. (Ny i NUDB fom. 2026?)"
         renamed_from = ["studprog", "studieprogram"]
 
 	[variables.uh_studieprogram_navn]
+		vardef_id = "CF-J7kZ2"
 		unit = "fag"
 		dtype = "STRING"
 		description_short = "Navnet til studentens studieprogram. Et studieprogram kjennetegnes ved at det ikke er nødvendig å søke nytt opptak for å ta nye emner innenfor studieprogrammet. (Ny i NUDB fom. 2026?)"
@@ -561,11 +590,14 @@ variables_sort_unit = [
         renamed_from = ["karakter_eks"]
 
     [variables.uh_emnekode]
+        vardef_id = "XDcd9R6t"
+        description_short = "Emnekode angir en avgrenset faglig enhet i et studieprogram, med eget innhold, læringsutbytte, vurderingsform og normalt et fastsatt omfang uttrykt i studiepoeng"
         unit = "fag"
         dtype = "STRING"
         renamed_from = ["emnekode"]
 
     [variables.uh_studienivaa]
+        vardef_id = "pj0MKnFL"
         unit = "fag"
         dtype = "STRING"
         description_short = "Type studieprogram. (Ny i NUDB fom. 2026?)"
@@ -573,11 +605,14 @@ variables_sort_unit = [
 
 
     [variables.uh_emnenavn]
+        vardef_id = "CLletKGm"  # uh_emnekode_navn
+        description_short = "Navn på emne eksamenen er tilknyttet"
         unit = "fag"
         dtype = "STRING"
         renamed_from = ["emnekode_navn", "uh_emnekode_navn"]
 
 	[variables.uh_utvekslingsavtale]
+		vardef_id = "n6CUKZ0Y"
 		unit = "uh"
 		dtype = "STRING"
 		description_short = "Betegnelse på ulike utvekslingsavtaler."
@@ -592,6 +627,7 @@ variables_sort_unit = [
 		klass_codelist = 0  # This means that the variable is never supposed to have a klass_codelist or klass_variant or similar.
 
     [variables.uh_studiepoeng_grad]
+        vardef_id = "bzWdIEjc"
         unit = "uh"
         dtype = "FLOAT"
         description_short = "Antall studiepoeng fullført grad"
@@ -620,6 +656,7 @@ variables_sort_unit = [
 		klass_codelist = 0  # This means that the variable is never supposed to have a klass_codelist or klass_variant or similar.
 
 	[variables.uh_studierett]
+		vardef_id = "-E6Gyq1X"
 		unit = "uh"
 		dtype = "STRING"
 		description_short = "Med eller uten studierett - eller Annet"
@@ -634,6 +671,7 @@ variables_sort_unit = [
 
 
 	[variables.uh_programprosent]
+		vardef_id = "Ywf3i5An"
 		unit = "uh"
 		dtype = "FLOAT"
 		renamed_from = ["uh_program_heltid_deltid"]
@@ -666,6 +704,7 @@ variables_sort_unit = [
 
 
     [variables.uh_undervisningsspraak]
+        vardef_id = "mzkOKuKB"
         unit = "uh"
         dtype = "STRING"
         description_short = "Undervisningsspråk. (Ny i NUDB fom. 2026?)"
@@ -689,6 +728,7 @@ variables_sort_unit = [
 
 
 	[variables.uh_studgrunnlagsland]
+		vardef_id = "UcCcjlTp"
 		unit = "land"
 		dtype = "STRING"
 		description_short = "Landkode for studiegrunnlag"
@@ -697,6 +737,7 @@ variables_sort_unit = [
 		renamed_from = ["studgrland"]
 
 	[variables.uh_statsborgerskap_inn]
+		vardef_id = "ePOycC0b"  # land_ssb_3
 		unit = "land"
 		dtype = "STRING"
 		description_short = "Landkode statsborgerskap rapportert fra institusjon"
@@ -706,6 +747,7 @@ variables_sort_unit = [
 
 
 	[variables.utd_studieland]
+		vardef_id = "h-fmLGy5"
 		unit = "land"
 		dtype = "STRING"
 		description_short = "Landkode for studieland"
