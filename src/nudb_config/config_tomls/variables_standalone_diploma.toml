@@ -36,7 +36,7 @@
 		unit = "vg"
         length = [2, 3]
 		dtype = "STRING"
-        klass_codelist = 0
+        klass_codelist = 0 # DET ER OPPRETTET EN KLASS KODELISTE, OPPDATER
 		renamed_from = ["reformkode"]
         description_short = "Reformkode. Enten KL eller R94."
 
@@ -76,3 +76,38 @@
         klass_codelist = 0
 		renamed_from = ["fravaer_timer", "fratimer"]
         description_short = "Fravær dette året i timer."
+
+    [variables.vg_vitnemaal_fagomfang]
+		unit = "karakter"
+		dtype = "INTEGER"
+        klass_codelist = 0
+        description_short = "Omfang på faget."
+
+    [variables.vg_vitnemaal_fagtypekode]
+		unit = "karakter"
+        length = [2]
+		dtype = "STRING"
+        klass_codelist = 0 # DET ER OPPRETTET EN KLASS KODELISTE, OPPDATER
+		renamed_from = ["fagt"]
+        description_short = "Fagtypekode. Satt for KL-fag."
+
+    [variables.vg_vitnemaal_eksamensformkode]
+		unit = "karakter"
+        length = [1, 2]
+		dtype = "STRING"
+        klass_codelist = 0 # DET ER OPPRETTET EN KLASS KODELISTE, OPPDATER
+        description_short = "Eksamensformkode angir hvilken eksamensform faget har."
+
+    [variables.vg_vitnemaal_eksamensaar]
+		unit = "tid"
+        length = [4]
+		dtype = "STRING"
+        klass_codelist = 0
+        description_short = "Eksamensår hvis eksamen."
+
+    [variables.vg_vitnemaal_terminkode]
+		unit = "karakter"
+        length = [1]
+		dtype = "STRING"
+        klass_codelist = 0 # DET ER OPPRETTET EN KLASS KODELISTE, OPPDATER
+        description_short = "Terminkode angir i hvilket termin faget ble tatt."

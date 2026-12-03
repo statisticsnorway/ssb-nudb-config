@@ -160,7 +160,37 @@
         bucket = "vgu"
         path_glob = "vgu/klargjorte-data/videregaaende-vitnemaal-karakterer_p[0-9][0-9][0-9][0-9]_p[0-9][0-9][0-9][0-9]_v*[0-9].parquet"
         variables = [
-            # pers
+            # ident
             "snr",
             "fnr",
+            "vg_vitnemaal_vitnemaalsnummer",
+
+            # tid
+            "vg_vitnemaal_avgangsaar",
+
+            # skole
+            "orgnrbed",
+            "orgnr_foretak",
+
+            # fagvar
+            "gro_fagkode_vigo",
+            "vg_vitnemaal_fagomfang",
+            "vg_vitnemaal_fagtypekode",
+            "gro_fagstatus",
+            "gro_fagmerknad",
+
+            # karaktervar
+            "vg_vitnemaal_karakter_standpunkt",
+            "vg_vitnemaal_karakter_eksamen",
+            "vg_vitnemaal_eksamensformkode",
+            "vg_vitnemaal_eksamensaar",
+            "vg_vitnemaal_terminkode"
         ]
+
+        [datasets.vg_vitnemaal_karakterer.dataset_specific_renames]
+            'omfang' = 'vg_vitnemaal_fagomfang'
+            'privat' = 'gro_fagstatus'
+            'pform' = 'vg_vitnemaal_ekamensformkode'
+            'aar' = 'vg_vitnemaal_eksamensaar'
+            'termin' = 'vg_vitnemaal_terminkode'
+            'mkode' = 'gro_fagmerknad'
