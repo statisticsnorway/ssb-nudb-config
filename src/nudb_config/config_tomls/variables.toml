@@ -67,7 +67,7 @@ variables_sort_unit = [
 
 
 	[variables.utd_datakilde]
-		vardef_id = "JIUBa3h0"  # utd_hoeyeste_datakilde
+		vardef_id = "Lm0k0XBF"
 		unit = "data"
 		dtype = "STRING"
 		description_short = "Kildene til utdanningsdata (dataleverandør eller system)"
@@ -143,6 +143,7 @@ variables_sort_unit = [
 ##################
 
     [variables.orgnrbed]
+		vardef_id = "txPZdMZG"
 		unit = "skole"
 		dtype = "STRING"
 		description_short = "Underenhet / Bedriftens organisasjons-ID definert av Brønnøysundregistered og VoF/BoF."
@@ -152,6 +153,7 @@ variables_sort_unit = [
 
 
     [variables.orgnr_foretak]
+		vardef_id = "0uqhybgL"  # Organisasjonsnummer (does not specifically define "foretak" like this variable does)
 		unit = "skole"
 		dtype = "STRING"
 		description_short = "Organisasjonsnummeret til Overenhet / Foretak / Juridisk Enhet. ID definert av Brønnøysundregistered og VoF/BoF."
@@ -202,6 +204,7 @@ variables_sort_unit = [
 		renamed_from = ["heldel", "utd_heltid_deltid_aktivitetsnivaa"]
 
 	[variables.utd_viderutd_nettbasert]
+		vardef_id = "VoiyL0U5"
 		unit = "fag"
 		dtype = "STRING"
 		description_short = "Med etterutdanning menes kortere kurs som ikke gir formell kompetanse, men som sikter mot fornyelse og ajourføring av en førstegangsutdanning. Med videreutdanning menes eksamensrettede studier/fag som gir formell kompetanse og studiepoengsuttelling i grad. Et videreutdanningstilbud vil ofte være en spesialisering/påbygging av en grunnutdanning. Grensen mellom ordinær utdanning og videreutdanning er likevel uklar."
@@ -239,6 +242,7 @@ variables_sort_unit = [
 #####################
 
     [variables.gr_grunnskolepoeng]
+		vardef_id = "NS-nF8om"
         unit = "gr"
         dtype = "FLOAT"
         description_short = "\"Grunnskolepoeng er samlet antall karakterpoeng ved avsluttet grunnskole. Definisjon t.o.m. 2006: Summen av elevens fagkarakterer i 11 fag. Når eleven har både standpunktkarakter og eksamenskarakter, er fagkarakteren gjennomsnittet av disse karakterene. Hvis eleven mangler karakter i noen fag, blir det lagt til poeng for inntil to fag ut fra gjennomsnittskarakteren i de fagene eleven har karakter i."
@@ -250,6 +254,7 @@ variables_sort_unit = [
 ####################################
 
 	[variables.gro_elevstatus]
+		vardef_id = "0OfrrAbh"
 		unit = "gro"
 		dtype = "STRING"
 		description_short = "Angir om personen er for eksempel elev, privatist, deltaker i tilbud spesielt tilpasset voksne, eller har individuell opplæringsplan."
@@ -266,6 +271,7 @@ variables_sort_unit = [
         renamed_from = ["fskolenr", "skolenummer"]
 
 	[variables.gro_fravaer_dager]
+		vardef_id = "2VjfkJDB"
         unit = "gro"
         dtype = "INTEGER"
         description_short = "Antall dager med fravær på vitnemålet. Fravær på kompetansebevis/vitnemål er kun utfylt hvis elevstatus <> V"
@@ -273,6 +279,7 @@ variables_sort_unit = [
 		klass_codelist = 0  # This means that the variable is never supposed to have a klass_codelist or klass_variant or similar.
 
     [variables.gro_fravaer_timer]
+		vardef_id = "VZRa8mjN"
         unit = "gro"
         dtype = "INTEGER"
         description_short = "Antall enkelttimer med fravær på vitnemålet. Fravær på kompetansebevis/vitnemål er kun utfylt hvis elevstatus <> V"
@@ -280,6 +287,7 @@ variables_sort_unit = [
 		klass_codelist = 0  # This means that the variable is never supposed to have a klass_codelist or klass_variant or similar.
 
     [variables.gro_programomraade]
+		vardef_id="j4zmtQxF"
 		unit = "gro"
 		dtype = "STRING"
 		description_short = "Programområdets alfanumeriske kode på 10 posisjoner. Koden er satt sammen av en grunnkode (de 6 første posisjonene) som er gitt av Utdanningsdirektoratet gjennom Grep-basen og kategorier/varianter (de 4 siste posisjonene) som er gitt av VIGO Kodeverksgruppe. De 4 siste posisjonene viser evt. kategorier/varianter til grunnkoden."
@@ -294,6 +302,7 @@ variables_sort_unit = [
 	# Tidligere ble denne imputert til fra UH ol. men vi ønsker å beholde kodelistene der slik de kommer inn
 	# Derfor blir dette en VG-variabel, som kun bør være utfylt med de som har utd_utdanningstype 211, 212, 220 eller 610
 	[variables.vg_fullfoertkode_detaljert]
+		vardef_id="b8n53IIH"
 		unit = "vg"
 		dtype = "STRING"
         description_short = "Fullførtkode slik den kommer inn fra VIGO."
@@ -302,13 +311,15 @@ variables_sort_unit = [
 		renamed_from = ["utfallu", "utd_fullfoertkode_inn"]
 
 	[variables.vg_antall_aarstimer_elevkurs]
-        unit = "vg"
+        vardef_id="kOtUCKdb"
+		unit = "vg"
         dtype = "INTEGER"
         description_short = "Viser hvor mange timer eleven har tatt av programområdet."
         renamed_from = ["aartimer"]
 		klass_codelist = 0  # This means that the variable is never supposed to have a klass_codelist or klass_variant or similar.
 
 	[variables.vg_kursprosent]
+		vardef_id = "knSqpW43"
 		unit = "vg"
 		dtype = "FLOAT"
 		description_short = "Viser hvor stor andel av programområdet eleven tar. Kursprosent beregnes i VIGO. Fagstatusene A,E,F,G,N,O,P,R,U,V (se registreringshåndboken) er med i beregning av kursprosenten, og i tillegg S dersom avbrudd >= 1/11. Det kan forekomme 0 (null) på filen."
@@ -324,6 +335,7 @@ variables_sort_unit = [
 		renamed_from = ["ant_fag"]
 
 	[variables.vg_karakterpoeng]
+		vardef_id = "uNvCkt_V"
 		unit = "vg"
 		dtype = "FLOAT"
 		description_short = "Karakterpoeng beregnes i VIGO som gjennomsnittet av tellende karakterer multiplisert med 10. (Ny i NUDB fom. 2026?)"
@@ -331,12 +343,14 @@ variables_sort_unit = [
         renamed_from = ["videregaendepoeng"]
 
 	[variables.vg_ervedtak_saer_spraak]
+		vardef_id = "yTT9Nt1z"
 		unit = "vg"
 		dtype = "BOOLEAN"
 		description_short = "Angir om eleven har vedtak om særskilt språkopplæring. Gjelder videregående opplæring. (Ny i NUDB fom. 2026?)"
 		renamed_from = ["vg_vedtak_saerskilt_spraak", "s_spraak"]
 
 	[variables.vg_kontraktstype]
+		vardef_id = "tu77nIZx"
 		unit = "vg"
 		dtype = "STRING"
 		description_short = "Type kontrakt som beskriver kompetansemål og opplæringsløp"
@@ -385,6 +399,7 @@ variables_sort_unit = [
 		klass_codelist = 906
 
 	[variables.vg_yrkes_og_studiekompetanse]
+		vardef_id = "_A-_CoJr"
 		unit = "vg"
 		dtype = "STRING"
 		description_short = "Videregående utdanning som gir både yrkeskompetanse og studiekompetanse samtidig (TAF=tekniske allmennfag eller YSK=yrkes- og studiekompetanse)"
@@ -393,6 +408,7 @@ variables_sort_unit = [
 		renamed_from = ["taf"]
 
 	[variables.vg_rettstype_inntak]
+		vardef_id = "BOeLSJbi"
 		unit = "fag"
 		dtype = "STRING"
 		description_short = "Rettstype til grunn for inntaket til elevkurset (søker-rettstype)."
@@ -408,6 +424,7 @@ variables_sort_unit = [
 		renamed_from = ["nylaerl", "vg_nylaerling"]
 
 	[variables.vg_bevistype]
+        vardef_id = "2ZIvEyKP"
         unit = "fag"
         dtype = "STRING"
         description_short = "Viser hvilken bevistype eleven har fått på opplæringen.variabelen ble fjernet fra NUDB fordi den ikke var utfylt. Den ble i en periode ikke hentet inn fra fylket. Nå (i 2014) er den utfylt på avsluttafilen, men ser ikke ut til å være riktig. van, 8.12.2014 Avslutta 2000/2001. Har foreløpig for dårlig kvalitetdoktype forekommer kun på avsluttet utdanning, settes ved avgang og endres ikke. Er ikke lagt inn i NUDB"
@@ -416,6 +433,7 @@ variables_sort_unit = [
         renamed_from = ["doktype"]
 
     [variables.vg_proevekandtype]
+        vardef_id = "z1_EN5pF"
         unit = "vg"
         dtype = "STRING"
         description_short = "Resultat av opplæringsform forut for prøve (lærling type). Endret fra o til oe i variabelnavnet 23.01.2026"
@@ -430,6 +448,8 @@ variables_sort_unit = [
         klass_codelist = 0 # This means that the variable is never supposed to have a klass_codelist or klass_variant or similar. Merkevariabel
 
 	[variables.vg_utdprogram]  # Kan kanskje kobles på fra nuskatalogen, men vi skal beholde den fra innfilene?
+		vardef_id = "gE2iDK5X"
+		description_short = "Studieretnings-/Utdanningsprogramkode (fra g2006-data)"
 		unit = "vg"
 		dtype = "STRING"
 		length = [2]
@@ -541,6 +561,7 @@ variables_sort_unit = [
         renamed_from = ["hskode"]
 
 	[variables.uh_fullfoertkode_inn]
+		vardef_id = "sErI0rj5"  # uh_fullfoertkode_detaljert
 		unit = "uh"
 		dtype = "STRING"
 		length = [1]
@@ -566,6 +587,8 @@ variables_sort_unit = [
 		description_short = "Kommune hvor campus er plassert. (New variable 2026)"
 
     [variables.uh_termin_rapportert]
+        vardef_id = "PktdVRvC"
+        description_short = "Termin/semester for innrapportering av data"
         unit = "fag"
         dtype = "STRING"
         renamed_from = ["termrapp"]
@@ -585,6 +608,8 @@ variables_sort_unit = [
 		renamed_from = ["studprog_navn"]
 
     [variables.uh_eksamen_karakter]
+        vardef_id = "xpVxX9N6"
+        description_short = "Karakter enkelteksamen"
         unit = "fag"
         dtype = "STRING"
         renamed_from = ["karakter_eks"]
@@ -621,6 +646,8 @@ variables_sort_unit = [
 		#klass_codelist = 792  # Denne er foreldet etter vi gikk over til å bruke kodelisten slik den kommer inn til oss
 
 	[variables.uh_eksamen_studpoeng]
+		vardef_id = "uF2uCytV"
+		description_short = "Studiepoeng for eksamen"
 		unit = "uh"
 		dtype = "FLOAT"
 		renamed_from = ["studpoeng_eks"]
@@ -635,11 +662,15 @@ variables_sort_unit = [
 		klass_codelist = 0  # This means that the variable is never supposed to have a klass_codelist or klass_variant or similar.
 
 	[variables.uh_eksamen_ergjentak]
+		vardef_id = "W5MVd0Sz"  # uh_eksamen_er_gjentak
+		description_short = "Gjentak"
 		unit = "uh"
 		dtype = "BOOLEAN"
 		renamed_from = ["gjentak"]
 
 	[variables.uh_antall_deleksamener]
+		vardef_id = "tcLhXSZi"
+		description_short = "Angir antall deleksamener avlagt av personen"
 		unit = "uh"
         dtype = "INTEGER"
 		# dtype = "STRING"
@@ -648,6 +679,8 @@ variables_sort_unit = [
 		klass_codelist = 0  # This means that the variable is never supposed to have a klass_codelist or klass_variant or similar.
 
 	[variables.uh_antall_deleksamener_bestatt]
+		vardef_id = "-sdrHhE7"
+		description_short = "Angir antall deleksamener bestått"
 		unit = "uh"
         dtype = "INTEGER"
 		# dtype = "STRING"
@@ -684,6 +717,7 @@ variables_sort_unit = [
         renamed_from = ["permisjon", "uh_permisjon"]
 
 	[variables.uh_studieprogresjon_hoest]
+		vardef_id = "Goy6FoZs"
 		unit = "uh"
 		dtype = "FLOAT"
 		description_short = "Planlagt studieprogresjon i høstsemesteret"
@@ -691,6 +725,7 @@ variables_sort_unit = [
 		klass_codelist = 0  # This means that the variable is never supposed to have a klass_codelist or klass_variant or similar.
 
     [variables.uh_utdplan]
+		vardef_id = "p6viD5vE"
 		unit = "uh"
         dtype = "STRING"
 		description_short = "Utdanningsplan"
@@ -737,7 +772,7 @@ variables_sort_unit = [
 		renamed_from = ["studgrland"]
 
 	[variables.uh_statsborgerskap_inn]
-		vardef_id = "ePOycC0b"  # land_ssb_3
+		vardef_id = "FF3IC4QZ"
 		unit = "land"
 		dtype = "STRING"
 		description_short = "Landkode statsborgerskap rapportert fra institusjon"

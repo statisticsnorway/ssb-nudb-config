@@ -68,6 +68,7 @@
 ###############################################################
 
     [variables.gro_avgiverskole_orgnrbed]
+		vardef_id = "Ykx-CJCU"  # bof_orgnrbed
 		unit = "skole"
 		dtype = "STRING"
 		description_short = "Underenhet / Bedriftens organisasjons-ID definert av Brønnøysundregistered og VoF/BoF til barneskolen som eleven gikk på"

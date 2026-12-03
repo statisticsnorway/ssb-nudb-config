@@ -56,6 +56,7 @@
 
 
 [variables.fa_erfagskole_nokut_nus]
+    vardef_id = "kJT8IWF5"  # fa_godkjent_fagskoleutd
     unit = "fa"
     dtype = "BOOLEAN"
     # If we include length, run_quality_suite will fail, because its supposed to be a BOOLEAN DUDE!
@@ -80,6 +81,7 @@
 
 
 [variables.uh_univ_eller_hoegskole]
+    vardef_id = "qM2kQyEi"  # uh_univ_eller_hogskole
     unit = "uh"
     dtype = "STRING"
     length = [1]

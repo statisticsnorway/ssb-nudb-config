@@ -8,6 +8,8 @@
 		outdated_comment = "Rydd foretaks-orgnr inn i kolonnen orgnr_foretak, og bedrifts-orgnr inn i orgnrbed. Historisk en blandet kolonne med bøde orgnr-bedrift og orgnr-foretak. 360 har vedtatt å dele dette i to rendyrkede kolonner."
 
 	[variables.utd_orgnr]
+		vardef_id = "bPgc93ry"
+		description_short = "Organisasjonsnummer til skole (elever, studenter) eller opplæringsbedrift (fagopplæring). Er en blanding av orgnr-bedrift og orgnr-foretak"
 		unit = "utdatert"
 		dtype = "STRING"
 		outdated_comment = "Rydd foretaks-orgnr inn i kolonnen orgnr_foretak, og bedrifts-orgnr inn i orgnrbed. Historisk en blandet kolonne med bøde orgnr-bedrift og orgnr-foretak. 360 har vedtatt å dele dette i to rendyrkede kolonner."

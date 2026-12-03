@@ -12,6 +12,7 @@
 
 
 [variables.pers_foedselsdato]
+	vardef_id = "PmH0tgtv"
 	unit = "tid"
 	dtype = "DATETIME"
 	description_short = "Personens fødselsdato, hentet fra FREGs situasjonsuttak."
