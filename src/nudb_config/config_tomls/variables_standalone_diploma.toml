@@ -91,6 +91,22 @@
 		renamed_from = ["fagt"]
         description_short = "Fagtypekode. Satt for KL-fag."
 
+    [variables.vg_vitnemaal_karakter_standpunkt]
+		unit = "karakter"
+        length = [1, 2]
+		dtype = "STRING"
+        klass_codelist = 0
+		renamed_from = ["standkar"]
+        description_short = "Standpunktkarakter i faget."
+
+    [variables.vg_vitnemaal_karakter_eksamen]
+		unit = "karakter"
+        length = [1, 2]
+		dtype = "STRING"
+        klass_codelist = 0
+		renamed_from = ["ekskar"]
+        description_short = "Standpunktkarakter i faget."
+
     [variables.vg_vitnemaal_eksamensformkode]
 		unit = "karakter"
         length = [1, 2]

@@ -191,6 +191,6 @@
             'omfang' = 'vg_vitnemaal_fagomfang'
             'privat' = 'gro_fagstatus'
             'pform' = 'vg_vitnemaal_ekamensformkode'
-            'aar' = 'vg_vitnemaal_eksamensaar'
+            'eksar' = 'vg_vitnemaal_eksamensaar'
             'termin' = 'vg_vitnemaal_terminkode'
             'mkode' = 'gro_fagmerknad'
