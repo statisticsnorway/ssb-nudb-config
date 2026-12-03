@@ -1,4 +1,5 @@
 [variables.snr_mrk]
+    vardef_id = ""  # Should not be added to vardef
 	unit = "pers"
 	dtype = "BOOLEAN"
     derived_from = ["snr"]
@@ -25,7 +26,7 @@
     renamed_from = ["utland", "uh_utland", "uh_erutland"]
     derived_from = ["utd_skolekom"]  # skolekom = 2580/2599
     derived_relevant_datasets = ["igang", "avslutta", "eksamen"]
-    description_short = "True hvis utd_skolekom indikerer en utenlandsk skole (verdi i ['0025', '1025', '2025', '2400', '2580'])."
+    description_short = "True hvis utd_skolekom indikerer en utenlandsk skole (verdi i ['0025', '1025', '2025', '2400', '2580']) Kodeliste ligger oppdatert i NUDBs config."
 
 
 ####################################################
@@ -56,6 +57,7 @@
 
 
 [variables.fa_erfagskole_nokut_nus]
+    vardef_id = "kJT8IWF5"  # fa_godkjent_fagskoleutd
     unit = "fa"
     dtype = "BOOLEAN"
     # If we include length, run_quality_suite will fail, because its supposed to be a BOOLEAN DUDE!
@@ -80,6 +82,7 @@
 
 
 [variables.uh_univ_eller_hoegskole]
+    vardef_id = "qM2kQyEi"  # uh_univ_eller_hogskole
     unit = "uh"
     dtype = "STRING"
     length = [1]
@@ -112,6 +115,7 @@
 
 
 [variables.uh_gruppering_nus]
+    vardef_id = "66WcQweV"  # utd_hoeyeste_uhgruppe_nus
     unit = "uh"
     dtype = "STRING"
     length = [2]
@@ -135,6 +139,7 @@
 
 # Disse to sekundærutledes fra utd_klassetrinn_lav_hoey_nus
 [variables.utd_klassetrinn_lav_nus]
+    vardef_id = "RNB-B8CH"  # utd_klassetrinn
     unit = "utd"
     dtype = "STRING"
     length = [2]
@@ -142,6 +147,7 @@
     description_short = "Laveste klassetrinn. Utledet ved å splitte utd_klassetrinn_lav_hoey_nus på '-' og hente første del."
 
 [variables.utd_klassetrinn_hoey_nus]
+    vardef_id = "RNB-B8CH"  # utd_klassetrinn
     unit = "utd"
     dtype = "STRING"
     length = [2]
@@ -238,6 +244,7 @@
     description_short = "Et rangeringstall for en utdanning, der høyere verdi er 'bedre'. Brukes for å velge høyeste utdanning."
 
 [variables.utd_hoeyeste_nus2000]
+    vardef_id = "kfrNkfM1"  # nus2000
     unit = "utd"
     dtype = "STRING"
     length = [6]
@@ -251,6 +258,7 @@
 
 
 [variables.utd_foreldres_utdnivaa_16aar]
+     vardef_id = "VWQuW3Zc"
      unit = "utd"
      dtype = "STRING"
      length = [1]
@@ -262,6 +270,7 @@
      description_short = "SOSBAK-variabel. Utledet ved å mappe første siffer i utd_foreldres_utdnivaa_16aar_nus2000 til en ny kodeliste."
 
 [variables.utd_foreldres_utdnivaa_16aar_nus2000]
+     vardef_id = "kfrNkfM1"  # nus2000
      unit = "utd"
      dtype = "STRING"
      derived_from = ["snr"]
@@ -270,6 +279,7 @@
      description_short = "Høyeste utdanning blant foreldrene ved barnets 16-årsdag (NUS2000-kode)."
 
 [variables.utd_hoeyeste_mor_nus2000]
+     vardef_id = "kfrNkfM1"  # nus2000
      unit = "utd"
      dtype = "STRING"
      renamed_from = ["nus2000_mor"]
@@ -279,6 +289,7 @@
      description_short = "Mors høyeste utdanning (NUS2000-kode), hentet fra det forhåndsberegnede datasettet for foreldres utdanning."
 
 [variables.utd_hoeyeste_far_nus2000]
+     vardef_id = "kfrNkfM1"  # nus2000
      unit = "utd"
      dtype = "STRING"
      renamed_from = ["nus2000_far"]
@@ -290,6 +301,7 @@
 
 
 [variables.uh_foerste_nus2000]
+    vardef_id = "kfrNkfM1"  # nus2000
     unit = "uh"
     dtype = "STRING"
     length = [6]
