@@ -1,4 +1,5 @@
 [variables.snr_mrk]
+    vardef_id = ""  # Should not be added to vardef  
 	unit = "pers"
 	dtype = "BOOLEAN"
     derived_from = ["snr"]
@@ -25,7 +26,7 @@
     renamed_from = ["utland", "uh_utland", "uh_erutland"]
     derived_from = ["utd_skolekom"]  # skolekom = 2580/2599
     derived_relevant_datasets = ["igang", "avslutta", "eksamen"]
-    description_short = "True hvis utd_skolekom indikerer en utenlandsk skole (verdi i ['0025', '1025', '2025', '2400', '2580'])."
+    description_short = "True hvis utd_skolekom indikerer en utenlandsk skole (verdi i ['0025', '1025', '2025', '2400', '2580']) Kodeliste ligger oppdatert i NUDBs config."
 
 
 ####################################################

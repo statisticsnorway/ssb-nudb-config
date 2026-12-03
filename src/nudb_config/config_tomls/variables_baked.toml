@@ -48,6 +48,7 @@
     derived_uses_datasets = ["utd_foreldres_utdnivaa"]
 
 [variables.far_snr]
+    vardef_id="pF5UJ_xW"
     unit = "pers"
     dtype = "STRING"
     length = [7, 36]
@@ -58,6 +59,7 @@
     derived_uses_datasets = ["utd_foreldres_utdnivaa"]
 
 [variables.mor_snr]
+    vardef_id="z4xJh4Eu"
     unit = "pers"
     dtype = "STRING"
     length = [7, 36]
