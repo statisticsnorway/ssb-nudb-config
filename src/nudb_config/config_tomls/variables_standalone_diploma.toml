@@ -48,12 +48,19 @@
 		renamed_from = ["vitstat", "vgdokstatuskode"]
         description_short = "Statuskode. A = Annullert betyr at dokumentet egentlig er slettet."
 
-    [variables.vg_vitnemaal_ergenstudkomp]
+    [variables.vg_vitnemaal_ergenstudkomp_dokument]
 		unit = "vg"
         length = [1]
 		dtype = "BOOLEAN"
         klass_codelist = 0
-        description_short = "Angir om 'har oppnådd generell studiekompetanse' står på dokumentet."
+        description_short = "Angir om 'har oppnådd generell studiekompetanse' står på dokumentet. Skolens opplysning."
+
+    [variables.vg_vitnemaal_ergenstudkomp_beregnet]
+		unit = "vg"
+        length = [1]
+		dtype = "BOOLEAN"
+        klass_codelist = 0
+        description_short = "Tilleggskontroll hos NVB om generell studiekompetanse er oppnådd."
 
     [variables.vg_vitnemaal_programomraade]
 		unit = "vg"

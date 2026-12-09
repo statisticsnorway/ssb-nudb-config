@@ -142,7 +142,8 @@
             "vg_vitnemaal_erfoerstegangsvm",
             "vg_vitnemaal_reformkode",
             "vg_vitnemaal_statuskode",
-            "vg_vitnemaal_ergenstudkomp",
+            "vg_vitnemaal_ergenstudkomp_dokument",
+            "vg_vitnemaal_ergenstudkomp_beregnet",
 
             # elev
             "vg_vitnemaal_programomraade",
