@@ -88,6 +88,7 @@
 		unit = "karakter"
 		dtype = "INTEGER"
         klass_codelist = 0
+        renamed_from = ["fag_omfang"]
         description_short = "Omfang på faget."
 
     [variables.vg_vitnemaal_fagtypekode]
@@ -95,7 +96,7 @@
         length = [2]
 		dtype = "STRING"
         klass_codelist = 1004
-		renamed_from = ["fagt"]
+		renamed_from = ["fagt", "fagtypekode"]
         description_short = "Fagtypekode. Satt for KL-fag."
 
     [variables.vg_vitnemaal_karakter_standpunkt]
@@ -111,7 +112,7 @@
         length = [1, 2]
 		dtype = "STRING"
         klass_codelist = 0
-		renamed_from = ["ekskar"]
+		renamed_from = ["ekskar", "karakter_eksamen"]
         description_short = "Standpunktkarakter i faget."
 
     [variables.vg_vitnemaal_eksamensformkode]
@@ -119,6 +120,7 @@
         length = [1, 2]
 		dtype = "STRING"
         klass_codelist = 1005
+        renamed_from = ["pform", "eksamensform"]
         description_short = "Eksamensformkode angir hvilken eksamensform faget har."
 
     [variables.vg_vitnemaal_eksamensaar]
@@ -126,6 +128,7 @@
         length = [4]
 		dtype = "STRING"
         klass_codelist = 0
+        renamed_from = ["eksar", "fag_aar"]
         description_short = "Eksamensår hvis eksamen."
 
     [variables.vg_vitnemaal_terminkode]

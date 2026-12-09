@@ -74,6 +74,9 @@
             "gro_fagmerknad", # ligger ikke på filen ennå, men ønsket i fremtiden
         ]
 
+        [datasets.gr_karakterer.dataset_specific_renames]
+            'karakter_standpunkt' = 'gro_karakter_standpunkt'
+
 
     [datasets.gr_karakterer.thresholds_empty]
         snr = 0.1
@@ -189,9 +192,8 @@
         ]
 
         [datasets.vg_vitnemaal_karakterer.dataset_specific_renames]
+            'karakter_standpunkt' = 'vg_vitnemaal_karakter_standpunkt'
             'omfang' = 'vg_vitnemaal_fagomfang'
             'privat' = 'gro_fagstatus'
-            'pform' = 'vg_vitnemaal_ekamensformkode'
-            'eksar' = 'vg_vitnemaal_eksamensaar'
             'termin' = 'vg_vitnemaal_terminkode'
             'mkode' = 'gro_fagmerknad'
