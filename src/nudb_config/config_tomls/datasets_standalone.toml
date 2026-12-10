@@ -134,7 +134,7 @@
 
             # tid
             "vg_vitnemaal_avgangsaar",
-            "vg_vitnemaal_dato_utstedt",
+            "vg_vitnemaal_utstedelsesdato",
 
             # skole
             "orgnrbed",
