@@ -1,5 +1,6 @@
 from datetime import UTC
 from datetime import datetime
+from pathlib import Path
 
 import pytest
 from pydantic import ValidationError
@@ -26,7 +27,7 @@ def test_set_path_date_limit(field: str) -> None:
     assert options[field] == cutoff
 
 
-def test_merge_path_date_limits(tmp_path) -> None:
+def test_merge_path_date_limits(tmp_path: Path) -> None:
     (tmp_path / "options.toml").write_text(
         "[options]\npaths_max_period_date = 2026-01-01T00:00:00Z\n"
         'paths_max_creation_date = "2026-02-01T00:00:00Z"\n',
