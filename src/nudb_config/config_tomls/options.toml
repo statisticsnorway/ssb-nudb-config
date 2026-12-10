@@ -5,3 +5,7 @@
 
     baked_data_use = true
     baked_data_use_v0 = false
+
+    # Omit these options to leave input-file dates unlimited. They should be undefined, as toml cannot represent None / null
+    # paths_max_period_date = 2026-01-01T00:00:00Z
+    # paths_max_creation_date = 2026-02-01T00:00:00Z
