@@ -2,12 +2,10 @@ from __future__ import annotations
 
 from datetime import datetime
 
-from pydantic import ConfigDict
-
 from .dotmap import DotMapBaseModel
 
 
-class Options(DotMapBaseModel):
+class Options(DotMapBaseModel, validate_assignment=True):
     """Typed options configuration.
 
     Attributes:
@@ -20,8 +18,6 @@ class Options(DotMapBaseModel):
         paths_max_creation_date: Latest file creation date eligible for input-file selection. Creation date is read from google cloud creation date (not modified date). None leaves it unlimited.
 
     """
-
-    model_config = ConfigDict(validate_assignment=True)
 
     warn_unsafe_derive: bool = True
     folder_path_local_parquet: str = ""
