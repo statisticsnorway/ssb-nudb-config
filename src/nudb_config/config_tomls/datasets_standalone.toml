@@ -75,7 +75,7 @@
         ]
 
         [datasets.gr_karakterer.dataset_specific_renames]
-            'karakter_standpunkt' = 'gro_karakter_standpunkt'
+            "karakter_standpunkt" = "gro_karakter_standpunkt"
 
 
     [datasets.gr_karakterer.thresholds_empty]
@@ -134,7 +134,7 @@
 
             # tid
             "vg_vitnemaal_avgangsaar",
-            "vg_vitnemaal_utstedelsesdato",
+            "vg_vitnemaal_utstedelse_dato",
 
             # skole
             "orgnrbed",
@@ -142,9 +142,9 @@
             "utd_skolekom",
 
             # vitnemaalvar
-            "vg_vitnemaal_erfoerstegangsvm",
-            "vg_vitnemaal_reformkode",
-            "vg_vitnemaal_statuskode",
+            "vg_vitnemaal_erfoerstegangsvitnemaal",
+            "vg_vitnemaal_reform",
+            "vg_vitnemaal_status",
             "vg_vitnemaal_ergenstudkomp_dokument",
             "vg_vitnemaal_ergenstudkomp_beregnet",
 
@@ -165,35 +165,26 @@
         path_glob = "vgu/klargjorte-data/videregaaende-vitnemaal-karakterer_p[0-9][0-9][0-9][0-9]_p[0-9][0-9][0-9][0-9]_v*[0-9].parquet"
         variables = [
             # ident
-            "snr",
-            "fnr",
             "vg_vitnemaal_vitnemaalsnummer",
-
-            # tid
-            "vg_vitnemaal_avgangsaar",
-
-            # skole
-            "orgnrbed",
-            "orgnr_foretak",
 
             # fagvar
             "gro_fagkode_vigo",
             "vg_vitnemaal_fagomfang",
-            "vg_vitnemaal_fagtypekode",
+            "vg_vitnemaal_fagtype",
             "gro_fagstatus",
             "gro_fagmerknad",
 
             # karaktervar
             "vg_vitnemaal_karakter_standpunkt",
             "vg_vitnemaal_karakter_eksamen",
-            "vg_vitnemaal_eksamensformkode",
+            "vg_vitnemaal_eksamensform",
             "vg_vitnemaal_eksamensaar",
-            "vg_vitnemaal_terminkode"
+            "vg_vitnemaal_termin"
         ]
 
         [datasets.vg_vitnemaal_karakterer.dataset_specific_renames]
-            'karakter_standpunkt' = 'vg_vitnemaal_karakter_standpunkt'
-            'omfang' = 'vg_vitnemaal_fagomfang'
-            'privat' = 'gro_fagstatus'
-            'termin' = 'vg_vitnemaal_terminkode'
-            'mkode' = 'gro_fagmerknad'
+            "karakter_standpunkt" = "vg_vitnemaal_karakter_standpunkt"
+            "omfang" = "vg_vitnemaal_fagomfang"
+            "privat" = "gro_fagstatus"
+            "termin" = "vg_vitnemaal_termin"
+            "mkode" = "gro_fagmerknad"

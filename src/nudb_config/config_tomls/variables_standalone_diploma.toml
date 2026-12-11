@@ -10,7 +10,7 @@
 		renamed_from = ["avgang", "vitnemaal_avgangsaar"]
         description_short = "Avgangsår. Det kalenderåret man har fullført og bestått vitnemålet."
 
-    [variables.vg_vitnemaal_utstedelsesdato]
+    [variables.vg_vitnemaal_utstedelse_dato]
 		unit = "tid"
 		dtype = "DATETIME"
         klass_codelist = 0
@@ -25,14 +25,14 @@
 		renamed_from = ["vitnr", "vitnemaalsnummer"]
         description_short = "Vitnemålsnummer. En person kan ha flere vitnemål."
 
-    [variables.vg_vitnemaal_erfoerstegangsvm]
+    [variables.vg_vitnemaal_erfoerstegangsvitnemaal]
 		unit = "vg"
         length = [1]
 		dtype = "BOOLEAN"
         klass_codelist = 0
         description_short = "Angir om utsteder anser dette å være et førstegangsvitnemål."
 
-    [variables.vg_vitnemaal_reformkode]
+    [variables.vg_vitnemaal_reform]
 		unit = "vg"
         length = [2, 3]
 		dtype = "STRING"
@@ -40,7 +40,7 @@
 		renamed_from = ["reformkode"]
         description_short = "Reformkode. Enten KL eller R94."
 
-    [variables.vg_vitnemaal_statuskode]
+    [variables.vg_vitnemaal_status]
 		unit = "vg"
         length = [1]
 		dtype = "STRING"
@@ -91,7 +91,7 @@
         renamed_from = ["fag_omfang"]
         description_short = "Omfang på faget."
 
-    [variables.vg_vitnemaal_fagtypekode]
+    [variables.vg_vitnemaal_fagtype]
 		unit = "karakter"
         length = [2]
 		dtype = "STRING"
@@ -115,7 +115,7 @@
 		renamed_from = ["ekskar", "karakter_eksamen"]
         description_short = "Standpunktkarakter i faget."
 
-    [variables.vg_vitnemaal_eksamensformkode]
+    [variables.vg_vitnemaal_eksamensform]
 		unit = "karakter"
         length = [1, 2]
 		dtype = "STRING"
@@ -131,7 +131,7 @@
         renamed_from = ["eksar", "fag_aar"]
         description_short = "Eksamensår hvis eksamen."
 
-    [variables.vg_vitnemaal_terminkode]
+    [variables.vg_vitnemaal_termin]
 		unit = "karakter"
         length = [1]
 		dtype = "STRING"
