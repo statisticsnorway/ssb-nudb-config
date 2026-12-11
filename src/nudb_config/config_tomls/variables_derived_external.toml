@@ -1,4 +1,5 @@
 [variables.pers_kjoenn]
+	vardef_id = "G7_KGiXq"  # kjoenn
 	unit = "pers"
 	dtype = "STRING"
 	description_short = "Personens kjønn, hentet fra FREGs situasjonsuttak."
@@ -11,6 +12,7 @@
 
 
 [variables.pers_foedselsdato]
+	vardef_id = "PmH0tgtv"
 	unit = "tid"
 	dtype = "DATETIME"
 	description_short = "Personens fødselsdato, hentet fra FREGs situasjonsuttak."
@@ -22,6 +24,7 @@
 
 
 [variables.pers_invkat]
+    vardef_id="0KPXnklP"
     unit = "pers"
     dtype = "STRING"
     description_short = "Personens innvandringskategori, hentet fra INNVBEF-datasettet."
@@ -36,6 +39,7 @@
 
 
 [variables.pers_foerste_bosattdato]
+    vardef_id="KHMWwy85"  # foerste_bosattdato
 	unit = "tid"
 	dtype = "DATETIME"
     description_short = "Dato for første bosetting i Norge, hentet fra INNVBEF-datasettet."
@@ -46,6 +50,7 @@
     derived_relevant_datasets = ["utd_person"]
 
 [variables.pers_innflyttingsdato]
+    vardef_id="i-PqtPsR"  # innflyttingsdato
 	unit = "tid"
 	dtype = "DATETIME"
     description_short = "Dato for innflytting til Norge, hentet fra INNVBEF-datasettet."
@@ -75,6 +80,7 @@
 ############
 
 [variables.pers_statsborgerskap]
+    vardef_id = "fQutRmy5"  # statsborgerskap
     unit = "pers"
     dtype = "STRING"
     description_short = "Statborgerskap land - 3 siffer landkode (SSB3)."
@@ -88,6 +94,7 @@
 
 
 [variables.pers_bokommune_nr]
+    vardef_id = "fM3DUf8O"  # komm_nr
     unit = "pers"
     dtype = "STRING"
     description_short = "Bokommune ved måletidspunkt."
@@ -102,6 +109,7 @@
 
 
 [variables.pers_gkrets_nr]
+    vardef_id = "-ChmmV4i"  # gkrets_nr
     unit = "pers"
     dtype = "STRING"
     description_short = "Grunnkrets ved måletidspunkt."
@@ -114,6 +122,7 @@
     derived_relevant_datasets = ["utd_person"]
 
 [variables.pers_bydel_nr]
+    vardef_id = "_B2Z2lJs"  # bydel_nr
     unit = "pers"
     dtype = "STRING"
     description_short = "Bydel ved måletidspunkt."
@@ -127,6 +136,7 @@
 
 
 [variables.pers_bokommune_16aar]
+    vardef_id = "fM3DUf8O"  # komm_nr
     unit = "pers"
     dtype = "STRING"
     description_short = "Bokommune ved utgang av året, personen fylte 16 år. For de yngre enn 16: siste kjente bokommune."
@@ -141,6 +151,7 @@
 
 
 [variables.pers_foedeland]
+    vardef_id = "mjcY7BRH"  # foedeland
     unit = "pers"
     dtype = "STRING"
     description_short = "Fødeland - 3 siffer landkode (SSB3)."
@@ -154,6 +165,7 @@
 
 
 [variables.pers_fra_land]
+    vardef_id = "8bE1ov_Q"  # fra_land
     unit = "pers"
     dtype = "STRING"
     description_short = "Landet personen flyttet fra, 3-sifret landkode (SSB3), hentet fra INNVBEF-datasettet."
@@ -168,6 +180,7 @@
 
 
 [variables.pers_landbak3gen]
+    vardef_id = "rp7ZNpd_"  # landbak3gen
     unit = "pers"
     dtype = "STRING"
     description_short = "Bakgrunnsland - 3 siffer landkode (SSB3)."
@@ -195,6 +208,7 @@
    description_short = "Utledet eierforhold for en organisasjon (statlig, kommunalt, privat etc.), basert på en mapping av sektorkoder fra BOF-uttak."
 
 [variables.bof_naering1_sn2025]
+    vardef_id="wRWduss8"  # naering_sn2025_1
 	unit = "bof"
 	dtype = "STRING"
     derived_from = ["orgnrbed"]
@@ -206,7 +220,8 @@
     klass_codelist = 6
 
 [variables.bof_naering2_sn2025]
-	unit = "bof"
+	vardef_id="QY3ziu5G" #  naering_sn2025_2
+    unit = "bof"
 	dtype = "STRING"
     derived_from = ["orgnrbed"]
 	description_short = "Sekundærnæringskoden til virksomheten, sn25"
@@ -217,6 +232,7 @@
     klass_codelist = 6
 
 [variables.bof_naering3_sn2025]
+    vardef_id="g4QUphFy"  # naering_sn2025_3
 	unit = "bof"
 	dtype = "STRING"
     derived_from = ["orgnrbed"]

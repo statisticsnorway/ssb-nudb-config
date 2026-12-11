@@ -14,7 +14,7 @@ def test_variables_name_field() -> None:
 
 
 def test_inserting_non_existant_field_raises() -> None:
-    with pytest.raises(ValueError, match="has no field"):
+    with pytest.raises(ValueError, match="non_existant_field"):
         settings.options["non_existant_field"] = "should error"
 
 
