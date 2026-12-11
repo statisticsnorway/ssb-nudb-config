@@ -29,7 +29,9 @@ requires-poetry = ">=2.0"
 pygments = ">=2.10.0"
 black = { extras = ["jupyter"], version = ">=23.1.0" }
 coverage = { extras = ["toml"], version = ">=6.2" }
-furo = ">=2021.11.12"
+# Furo pulls in Soup Sieve through Beautiful Soup. Patched releases need Python 3.11.5.
+furo = { version = ">=2021.11.12", python = ">=3.11.5" }
+soupsieve = { version = ">=3.0.2", python = ">=3.11.5" }
 mypy = ">=0.930"
 pre-commit = ">=2.16.0"
 pre-commit-hooks = ">=4.1.0"
