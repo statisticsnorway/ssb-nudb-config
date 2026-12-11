@@ -1,0 +1,139 @@
+###########################
+# Vitnemål i videregående #
+###########################
+
+    [variables.vg_vitnemaal_avgangsaar]
+		unit = "tid"
+		length = [4]
+		dtype = "STRING"
+        klass_codelist = 0
+		renamed_from = ["avgang", "vitnemaal_avgangsaar"]
+        description_short = "Avgangsår. Det kalenderåret man har fullført og bestått vitnemålet."
+
+    [variables.vg_vitnemaal_utstedelse_dato]
+		unit = "tid"
+		dtype = "DATETIME"
+        klass_codelist = 0
+		renamed_from = ["utdato", "vitnemaal_dato_utstedt"]
+        description_short = "Utstedelsesdato. Datoen vitnemålet ble utstedt."
+
+    [variables.vg_vitnemaal_vitnemaalsnummer]
+		unit = "vg"
+        length = [13, 18]
+		dtype = "STRING"
+        klass_codelist = 0
+		renamed_from = ["vitnr", "vitnemaalsnummer"]
+        description_short = "Vitnemålsnummer. En person kan ha flere vitnemål."
+
+    [variables.vg_vitnemaal_erfoerstegangsvitnemaal]
+		unit = "vg"
+        length = [1]
+		dtype = "BOOLEAN"
+        klass_codelist = 0
+        description_short = "Angir om utsteder anser dette å være et førstegangsvitnemål."
+
+    [variables.vg_vitnemaal_reform]
+		unit = "vg"
+        length = [2, 3]
+		dtype = "STRING"
+        klass_codelist = 1007
+		renamed_from = ["reformkode"]
+        description_short = "Reformkode. Enten KL eller R94."
+
+    [variables.vg_vitnemaal_status]
+		unit = "vg"
+        length = [1]
+		dtype = "STRING"
+        klass_codelist = 0
+		renamed_from = ["vitstat", "vgdokstatuskode"]
+        description_short = "Statuskode. A = Annullert betyr at dokumentet egentlig er slettet."
+
+    [variables.vg_vitnemaal_ergenstudkomp_dokument]
+		unit = "vg"
+        length = [1]
+		dtype = "BOOLEAN"
+        klass_codelist = 0
+        description_short = "Angir om 'har oppnådd generell studiekompetanse' står på dokumentet. Skolens opplysning."
+
+    [variables.vg_vitnemaal_ergenstudkomp_beregnet]
+		unit = "vg"
+        length = [1]
+		dtype = "BOOLEAN"
+        klass_codelist = 0
+        description_short = "Tilleggskontroll hos NVB om generell studiekompetanse er oppnådd."
+
+    [variables.vg_vitnemaal_programomraade]
+		unit = "vg"
+        length = [4, 6]
+		dtype = "STRING"
+        klass_codelist = 0
+		renamed_from = ["nvb_programomraade", "kurskode"]
+        description_short = "Programområdekode. Tilsvarer kurskode for R94."
+
+    [variables.vg_vitnemaal_fravaer_dager]
+		unit = "vg"
+		dtype = "FLOAT"
+        klass_codelist = 0
+		renamed_from = ["fravaer_dager", "fradag"]
+        description_short = "Fravær dette året i dager."
+
+    [variables.vg_vitnemaal_fravaer_timer]
+		unit = "vg"
+		dtype = "FLOAT"
+        klass_codelist = 0
+		renamed_from = ["fravaer_timer", "fratimer"]
+        description_short = "Fravær dette året i timer."
+
+    [variables.vg_vitnemaal_fagomfang]
+		unit = "karakter"
+		dtype = "INTEGER"
+        klass_codelist = 0
+        renamed_from = ["fag_omfang"]
+        description_short = "Omfang på faget."
+
+    [variables.vg_vitnemaal_fagtype]
+		unit = "karakter"
+        length = [2]
+		dtype = "STRING"
+        klass_codelist = 1004
+		renamed_from = ["fagt", "fagtypekode"]
+        description_short = "Fagtypekode. Satt for KL-fag."
+
+    [variables.vg_vitnemaal_karakter_standpunkt]
+		unit = "karakter"
+        length = [1, 2]
+		dtype = "STRING"
+        klass_codelist = 0
+		renamed_from = ["standkar"]
+        description_short = "Standpunktkarakter i faget."
+
+    [variables.vg_vitnemaal_karakter_eksamen]
+		unit = "karakter"
+        length = [1, 2]
+		dtype = "STRING"
+        klass_codelist = 0
+		renamed_from = ["ekskar", "karakter_eksamen"]
+        description_short = "Standpunktkarakter i faget."
+
+    [variables.vg_vitnemaal_eksamensform]
+		unit = "karakter"
+        length = [1, 2]
+		dtype = "STRING"
+        klass_codelist = 1005
+        renamed_from = ["pform", "eksamensform"]
+        description_short = "Eksamensformkode angir hvilken eksamensform faget har."
+
+    [variables.vg_vitnemaal_eksamensaar]
+		unit = "tid"
+        length = [4]
+		dtype = "STRING"
+        klass_codelist = 0
+        renamed_from = ["eksar", "fag_aar"]
+        description_short = "Eksamensår hvis eksamen."
+
+    [variables.vg_vitnemaal_termin]
+		unit = "karakter"
+        length = [1]
+		dtype = "STRING"
+        klass_codelist = 1006
+        description_short = "Terminkode angir i hvilket termin faget ble tatt."

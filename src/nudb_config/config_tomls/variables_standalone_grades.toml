@@ -7,14 +7,14 @@
 		length = [3, 6, 7]
 		dtype = "STRING"
         klass_codelist = 0 # Bruker vigo sine koder rett i dataen, så ikke bruk for kodeliste.
-		renamed_from = ["fagkode", "vg_fagkode"]
+		renamed_from = ["fagkode", "vg_fagkode", "fag_kode"]
 
     [variables.gro_karakter_standpunkt]
         unit = "karakter"
         dtype = "STRING"
         length = [1, 2]
         klass_codelist = 782
-		renamed_from = ["stp", "karakter_standpunkt", "vg_karakter_standpunkt"]
+		renamed_from = ["stp", "vg_karakter_standpunkt"]
 
     [variables.gro_karakter_skriftlig]
         unit = "karakter"
@@ -63,7 +63,7 @@
         dtype = "STRING"
         length = [1]
         klass_codelist = 766
-		renamed_from = ["fagstatus", "vg_fagstatus"]
+		renamed_from = ["fagstatus", "vg_fagstatus", "fag_status"]
         description_short = "Elevens, privatistens eller kandidatens status på et gitt fag."
 
     [variables.gro_karakterstatus]
@@ -78,7 +78,7 @@
         unit = "karakter"
         dtype = "STRING"
         length = [5]
-		renamed_from = ["fagmerknad_kode"]
+		renamed_from = ["fagmerknad_kode", "fag_merknadkode"]
 
     [variables.gro_erfagikursprosent]
         unit = "karakter"

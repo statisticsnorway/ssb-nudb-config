@@ -37,7 +37,7 @@
     unit = "vg"
     dtype = "STRING"
     length = [1]
-    renamed_from = ["komp"]
+    renamed_from = ["komp", "nus2000_kompetanse"]
     klass_codelist = 36
     klass_variant_search_term = "Kompetanse"
     derived_from = ["nus2000"]  # Kan vi utlede fra programomraadekode heller/ i tillegg?
