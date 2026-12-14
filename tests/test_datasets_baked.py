@@ -12,6 +12,15 @@ def test_baked_flags_in_packaged_datasets() -> None:
     assert settings.datasets.avslutta.baked is False
 
 
+def test_baked_dataset_identifiers() -> None:
+    education = settings.datasets.utd_hoeyeste.variables
+    parents = settings.datasets.utd_foreldres_utdnivaa.variables
+
+    assert education and {"snr", "utd_hendelse_id", "nudb_dataset_id"} <= set(education)
+    assert parents and {"snr", "far_snr", "mor_snr", "nudb_dataset_id"} <= set(parents)
+    assert "utd_hendelse_id" not in parents
+
+
 @pytest.mark.parametrize(
     ("baked_override", "expected"),
     [("", True), ("baked = false\n", False)],

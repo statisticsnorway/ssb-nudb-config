@@ -20,6 +20,8 @@
             'utd_hoeyeste_dato',
             'utd_hoeyeste_aar',
             'utd_hoeyeste_rangering',
+            'utd_hendelse_id',
+            'nudb_dataset_id',
             'utd_hoeyeste_nus2000_ujustert',
             'utd_hoeyeste_nus2000'
             ]
@@ -42,5 +44,6 @@
             'far_utd_hoeyeste_rangering',
             'utd_hoeyeste_mor_nus2000',
             'mor_utd_hoeyeste_rangering',
-            'utd_foreldres_utdnivaa_16aar_nus2000'
+            'utd_foreldres_utdnivaa_16aar_nus2000',
+            'nudb_dataset_id'
         ]
