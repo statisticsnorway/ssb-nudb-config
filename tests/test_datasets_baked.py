@@ -16,8 +16,10 @@ def test_baked_dataset_identifiers() -> None:
     education = settings.datasets.utd_hoeyeste.variables
     parents = settings.datasets.utd_foreldres_utdnivaa.variables
 
-    assert education and {"snr", "utd_hendelse_id", "nudb_dataset_id"} <= set(education)
-    assert parents and {"snr", "far_snr", "mor_snr", "nudb_dataset_id"} <= set(parents)
+    assert education is not None
+    assert {"snr", "utd_hendelse_id", "nudb_dataset_id"} <= set(education)
+    assert parents is not None
+    assert {"snr", "far_snr", "mor_snr", "nudb_dataset_id"} <= set(parents)
     assert "utd_hendelse_id" not in parents
 
 
